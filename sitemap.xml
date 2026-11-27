@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/grod/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/grod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/stronghold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/grod/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/en/stronghold/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/grod/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/stronghold/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/grod/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/wesprzyj/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/wesprzyj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/wesprzyj/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/wesprzyj/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/wesprzyj/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/pokazy/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/pokazy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/pokazy/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/en/shows/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/pokazy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/shows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/pokazy/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/dolacz/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/dolacz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/join/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/dolacz/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/en/join/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/dolacz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/join/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/dolacz/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/prywatnosc/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/prywatnosc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/prywatnosc/"/>
+  </url>
+  <url>
+    <loc>https://erakedon.github.io/rujewit.pl/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://erakedon.github.io/rujewit.pl/prywatnosc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erakedon.github.io/rujewit.pl/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erakedon.github.io/rujewit.pl/prywatnosc/"/>
+  </url>
+</urlset>
